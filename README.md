@@ -4,7 +4,7 @@
 **Program:** Year Up United – Data Analytics
 
 ## Video Presentation
-[Watch my Capstone 2 video](https://www.youtube.com/watch?v=dQw4w9WgXcQ&list=RDdQw4w9WgXcQ&start_radio=1)
+[Watch my Capstone 2 video](https://youtu.be/yKU5pFW4LVc)
 
 ## Overview
 EmporiUm is a student bookstore chain that sells textbooks, tech gear, art supplies, and more. This project uses Python (pandas and Matplotlib) to analyze in-store sales data and compare two sales territories. The goal is to help the marketing team understand sales performance and decide where to focus in the next quarter.
